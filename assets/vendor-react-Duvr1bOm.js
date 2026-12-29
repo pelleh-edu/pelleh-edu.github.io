@@ -1,4 +1,4 @@
-import{r as E}from"./vendor-query-Bddy0nLT.js";var o={exports:{}},i={};/**
+import{r as E}from"./vendor-query-CUbOrE7H.js";var o={exports:{}},i={};/**
  * @license React
  * react-dom.production.js
  *
